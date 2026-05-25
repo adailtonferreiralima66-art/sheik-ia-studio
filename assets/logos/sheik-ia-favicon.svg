@@ -1,0 +1,54 @@
+<svg viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+  <!-- Favicon version - small and clean -->
+  <rect width="128" height="128" fill="#0A0E27" rx="12"/>
+  
+  <!-- S Circuit for favicon -->
+  <g transform="translate(20, 20)">
+    <!-- Top curve of S -->
+    <path d="M 25 15 Q 45 5, 65 25" 
+          stroke="#D4AF37" 
+          stroke-width="5" 
+          fill="none" 
+          stroke-linecap="round" 
+          stroke-linejoin="round"/>
+    
+    <!-- Top connection point -->
+    <circle cx="65" cy="25" r="3" fill="#D4AF37"/>
+    
+    <!-- Middle vertical line -->
+    <line x1="65" y1="25" x2="65" y2="45" 
+          stroke="#D4AF37" 
+          stroke-width="5" 
+          stroke-linecap="round"/>
+    
+    <!-- Middle curve of S -->
+    <path d="M 25 45 Q 45 35, 65 45" 
+          stroke="#D4AF37" 
+          stroke-width="5" 
+          fill="none" 
+          stroke-linecap="round" 
+          stroke-linejoin="round"/>
+    
+    <!-- Connection point left -->
+    <circle cx="25" cy="45" r="3" fill="#D4AF37"/>
+    
+    <!-- Bottom curve of S -->
+    <path d="M 65 45 Q 45 55, 25 70" 
+          stroke="#D4AF37" 
+          stroke-width="5" 
+          fill="none" 
+          stroke-linecap="round" 
+          stroke-linejoin="round"/>
+    
+    <!-- Bottom connection point -->
+    <circle cx="25" cy="70" r="3" fill="#D4AF37"/>
+    
+    <!-- Side circuit accent -->
+    <line x1="65" y1="45" x2="78" y2="45" 
+          stroke="#D4AF37" 
+          stroke-width="4" 
+          stroke-linecap="round"/>
+    
+    <circle cx="78" cy="45" r="2.5" fill="#D4AF37"/>
+  </g>
+</svg>
